@@ -1,0 +1,9 @@
+{
+ "version": "0.18.0",
+ "notes": [
+  "The game can update itself from the title screen"
+ ],
+ "size": 151668496,
+ "sha256": "f6bec9237d1c7b2e1994a6128976484bb4287461a7ff450347682003c9c93181",
+ "piece": 8388608
+}
