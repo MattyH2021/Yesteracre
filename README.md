@@ -2,16 +2,13 @@
 
 *You've never been here before. Everyone remembers you.*
 
-A cozy farm by day, dangerous nights, and dungeons to explore, for one to four players on the same Wi-Fi. For Android phones and tablets, and Windows.
+A cozy farm by day, dangerous nights, and dungeons to explore, for one to four players on the same Wi-Fi. For Android phones and tablets.
 
 ## Get the game
 
-Everything is on the [Releases page](https://github.com/MattyH2021/Yesteracre/releases/latest).
+The game updates itself from this page: when there's a new version, its title screen says so. Updating keeps your farm. For your first install, ask whoever invited you to play.
 
-- **Android:** download `Yesteracre.apk` and open it. Android asks once whether to allow installing apps from your browser.
-- **Windows:** download `Yesteracre-Windows.zip`, unpack it and run the game inside.
-
-After that, the title screen tells you when there's a new version. Updating keeps your farm. To play together, every device needs the same version.
+To play together, every device needs a version that matches.
 
 ## Credits
 
@@ -25,4 +22,4 @@ After that, the title screen tells you when there's a new version. Updating keep
 - **Lettering:** Fredoka, by The Fredoka Project Authors
 - **Made with:** Godot Engine
 
-This page holds finished downloads only. The game and the art in it are not open source; please don't take them out or share them separately.
+This page holds the finished game only, cut into pieces on a branch for each version. The game and the art in it are not open source; please don't take them out or share them separately.
