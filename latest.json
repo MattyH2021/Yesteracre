@@ -1,9 +1,12 @@
 {
- "version": "0.18.0",
+ "version": "0.19.0",
  "notes": [
-  "The game can update itself from the title screen"
+  "Raise an animal companion on your crops and take it into dungeons",
+  "Add rooms to your farmhouse, and find a new dungeon behind the Monday Door every week",
+  "Tell the story again after the ending, with tougher monsters and better finds",
+  "Village plans and rare things to spend coins on. From level 8, falling costs more coins"
  ],
- "size": 151668496,
- "sha256": "f6bec9237d1c7b2e1994a6128976484bb4287461a7ff450347682003c9c93181",
+ "size": 155365785,
+ "sha256": "5ffb3e5bf7201d290ebe1a94d7db403a327920dd8a3a0eaa6190b8cb10862eb2",
  "piece": 8388608
 }
