@@ -1,12 +1,12 @@
 {
- "version": "0.20.0",
+ "version": "0.21.0",
  "notes": [
-  "A new far land after the ending, and four big raids with gear sets of their own",
-  "New festivals and surprise days, and a fishing contest every season",
-  "Better crops, animals you can breed, and farm projects to build with friends",
-  "Tidier menus and a smaller, faster game. Friends who lose the Wi-Fi keep their gear on"
+  "Save your farms to a file and open them on another phone: My farms, then Keep them safe",
+  "Married couples can adopt a child, who grows up and helps on the farm",
+  "Photo mode: pose everybody, pick the light and a frame, and keep the picture",
+  "Play with a gamepad. Bigger text, left-handed buttons and clearer loot colours"
  ],
- "size": 114975446,
- "sha256": "e0f9dc43a7cb634b51794ff24cec0d59a1f9d587515add667342d1eed9db7871",
+ "size": 115424991,
+ "sha256": "348c739be1787c0a645113c2f070d5b852d470e6c8917bbb8e0d41f646af093d",
  "piece": 8388608
 }
