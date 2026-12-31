@@ -1,12 +1,12 @@
 {
- "version": "0.19.0",
+ "version": "0.20.0",
  "notes": [
-  "Raise an animal companion on your crops and take it into dungeons",
-  "Add rooms to your farmhouse, and find a new dungeon behind the Monday Door every week",
-  "Tell the story again after the ending, with tougher monsters and better finds",
-  "Village plans and rare things to spend coins on. From level 8, falling costs more coins"
+  "A new far land after the ending, and four big raids with gear sets of their own",
+  "New festivals and surprise days, and a fishing contest every season",
+  "Better crops, animals you can breed, and farm projects to build with friends",
+  "Tidier menus and a smaller, faster game. Friends who lose the Wi-Fi keep their gear on"
  ],
- "size": 155365785,
- "sha256": "5ffb3e5bf7201d290ebe1a94d7db403a327920dd8a3a0eaa6190b8cb10862eb2",
+ "size": 114975446,
+ "sha256": "e0f9dc43a7cb634b51794ff24cec0d59a1f9d587515add667342d1eed9db7871",
  "piece": 8388608
 }
