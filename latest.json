@@ -1,12 +1,12 @@
 {
- "version": "0.23.0",
+ "version": "0.24.0",
  "notes": [
-  "A sunken village to explore: sail out, dive in, solve water puzzles and meet the bell at the bottom",
-  "More to do with your boat: paint, sails, fittings, and villagers or your child can come along",
-  "Steadier play with friends on slow Wi-Fi: creatures no longer stand in the wrong place",
-  "Fix: the Windows version no longer closes by itself because of a sound fault"
+  "Your own inn: mend the old house on stilts off the north-east shore, from farm level 9",
+  "Cook supper for travellers once a day, alone or with friends, and hear nine guests' stories",
+  "Dungeon doors warn you when the larder is too empty for a long fight",
+  "Play together on the same version: everybody in a group needs this update"
  ],
- "size": 116899899,
- "sha256": "b0798ca3e680e0121e4572196e77a12ceb88405d7fe7fc8be8272fc0d02e6d31",
+ "size": 117700575,
+ "sha256": "afa33ee800a6d854fd0593ce3e32511b9773cd07101be120c9c7be680c987c24",
  "piece": 8388608
 }
