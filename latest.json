@@ -1,12 +1,12 @@
 {
- "version": "0.22.0",
+ "version": "0.23.0",
  "notes": [
-  "Buy a boat at the Long Pier and sail the open sea: deep water fish, nine small islands and two sea monsters",
-  "Pony races, snowball fights and cook-offs on the new games field, alone or with friends",
-  "The children have longer stories, with a small adventure you go on together",
-  "Fixes: a fault that could close the game by itself, gamepads, and friends who join during a festival"
+  "A sunken village to explore: sail out, dive in, solve water puzzles and meet the bell at the bottom",
+  "More to do with your boat: paint, sails, fittings, and villagers or your child can come along",
+  "Steadier play with friends on slow Wi-Fi: creatures no longer stand in the wrong place",
+  "Fix: the Windows version no longer closes by itself because of a sound fault"
  ],
- "size": 116580740,
- "sha256": "072ffebc9113c6730f5039766796a5c732dcd768e54e0c335e70e0601a3a4b17",
+ "size": 116899899,
+ "sha256": "b0798ca3e680e0121e4572196e77a12ceb88405d7fe7fc8be8272fc0d02e6d31",
  "piece": 8388608
 }
