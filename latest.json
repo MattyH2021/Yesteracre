@@ -1,12 +1,12 @@
 {
- "version": "0.21.0",
+ "version": "0.22.0",
  "notes": [
-  "Save your farms to a file and open them on another phone: My farms, then Keep them safe",
-  "Married couples can adopt a child, who grows up and helps on the farm",
-  "Photo mode: pose everybody, pick the light and a frame, and keep the picture",
-  "Play with a gamepad. Bigger text, left-handed buttons and clearer loot colours"
+  "Buy a boat at the Long Pier and sail the open sea: deep water fish, nine small islands and two sea monsters",
+  "Pony races, snowball fights and cook-offs on the new games field, alone or with friends",
+  "The children have longer stories, with a small adventure you go on together",
+  "Fixes: a fault that could close the game by itself, gamepads, and friends who join during a festival"
  ],
- "size": 115424991,
- "sha256": "348c739be1787c0a645113c2f070d5b852d470e6c8917bbb8e0d41f646af093d",
+ "size": 116580740,
+ "sha256": "072ffebc9113c6730f5039766796a5c732dcd768e54e0c335e70e0601a3a4b17",
  "piece": 8388608
 }
