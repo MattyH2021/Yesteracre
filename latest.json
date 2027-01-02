@@ -1,12 +1,12 @@
 {
- "version": "0.25.0",
+ "version": "0.26.0",
  "notes": [
-  "A ghost ship on foggy nights at sea: climb aboard with a bigger boat for a dungeon that changes every time",
-  "More crops worth growing in every season, and Wren pays extra for two of them",
-  "More life at the inn: overnight guests, special supper evenings and rooms upstairs to decorate",
-  "A new opening, splash picture and app icon. Everybody in a group needs this update"
+  "Meet Fliss Farthing: race her to the loot in dungeons, hear her story, and one day fight side by side",
+  "Forge a weapon of your own, name it, and feed it bosses' keepsakes and finds until it's grown",
+  "Smoother play on big farms and busy nights, and a quicker start",
+  "Everybody in a group needs this update"
  ],
- "size": 119886992,
- "sha256": "04914be9805d30e8e86c8de14fe667784f601b3567d2d621a1386d1e39ecc41c",
+ "size": 120085298,
+ "sha256": "789d65cd2d0e6eafef4fb1a63b183d25434f3d29cdb1f32d672e7bae0d9d0e25",
  "piece": 8388608
 }
