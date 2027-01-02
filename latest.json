@@ -1,12 +1,12 @@
 {
- "version": "0.24.0",
+ "version": "0.25.0",
  "notes": [
-  "Your own inn: mend the old house on stilts off the north-east shore, from farm level 9",
-  "Cook supper for travellers once a day, alone or with friends, and hear nine guests' stories",
-  "Dungeon doors warn you when the larder is too empty for a long fight",
-  "Play together on the same version: everybody in a group needs this update"
+  "A ghost ship on foggy nights at sea: climb aboard with a bigger boat for a dungeon that changes every time",
+  "More crops worth growing in every season, and Wren pays extra for two of them",
+  "More life at the inn: overnight guests, special supper evenings and rooms upstairs to decorate",
+  "A new opening, splash picture and app icon. Everybody in a group needs this update"
  ],
- "size": 117700575,
- "sha256": "afa33ee800a6d854fd0593ce3e32511b9773cd07101be120c9c7be680c987c24",
+ "size": 119886992,
+ "sha256": "04914be9805d30e8e86c8de14fe667784f601b3567d2d621a1386d1e39ecc41c",
  "piece": 8388608
 }
